@@ -1,0 +1,19 @@
+order_id,order_date,customer_name,customer_email,product_name,category,quantity,unit_price,store_city,payment_method,revenue
+R1001,2026-01-02,Alice Johnson,alice@email.com,Wireless Mouse,Accessories,2,25,New York,Card,50
+R1002,2026-01-03,Bob Smith,bob@email.com,USB-C Cable,Accessories,3,12,Chicago,Cash,36
+R1003,2026-01-04,Carla Gomez,carla@email.com,Laptop Stand,Office,1,45,Austin,Card,45
+R1004,2026-01-05,David Lee,david@email.com,Wireless Mouse,Accessories,1,25,Seattle,Upi,25
+R1005,2026-01-06,Eva Brown,eva@email.com,Keyboard,Accessories,1,40,New York,Card,40
+R1006,2026-01-07,Frank Moore,frank@email.com,Monitor,Electronics,2,180,Boston,Card,360
+R1008,2026-01-08,Henry Ford,henry@email.com,Desk Lamp,Office,2,30,Austin,Card,60
+R1009,2026-09-01,Ivy Chen,ivy@email.com,Monitor,Electronics,1,180,Seattle,Card,180
+R1011,2026-01-11,Alice Johnson,alice@email.com,Keyboard,Accessories,2,40,New York,Card,80
+R1012,2026-01-12,Bob Smith,bob@email.com,Monitor,Electronics,1,180,Chicago,Upi,180
+R1013,2026-01-12,Carla Gomez,carla@email.com,Desk Lamp,Office,3,30,Austin,Card,90
+R1014,2026-01-13,David Lee,david@email.com,Laptop Stand,Office,2,45,Seattle,Card,90
+R1015,2026-01-14,Eva Brown,eva@email.com,Wireless Mouse,Accessories,4,25,New York,Cash,100
+R1016,2026-01-15,Frank Moore,frank@email.com,Keyboard,Accessories,1,40,Boston,Card,40
+R1017,2026-01-16,Grace Kim,grace@email.com,Monitor,Electronics,1,180,Chicago,Card,180
+R1018,2026-01-17,Henry Ford,henry@email.com,USB-C Cable,Accessories,2,12,Austin,Cash,24
+R1019,2026-01-18,Ivy Chen,ivy@email.com,Desk Lamp,Office,1,30,Seattle,Card,30
+R1020,2026-01-19,Jack Wilson,jack@email.com,Monitor,Electronics,2,180,Miami,Card,360

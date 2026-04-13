@@ -1,0 +1,23 @@
+Retail Sales Analysis - Raw Dataset (Messy on purpose for cleaning practice),,,,,,,,,
+,,,,,,,,,
+ Order ID ,order date,Customer Name ,customer-email, Product ,Category, Qty ,Unit Price , Store City,Payment Method 
+R1001,1/2/2026, Alice Johnson ,alice@email.com,Wireless Mouse,Accessories,2,25,New York,Card
+R1002,2026-01-03,Bob Smith,bob@email.com,USB-C Cable,Accessories,3,12,Chicago,Cash
+R1003,04-Jan-2026,Carla Gomez,carla@email.com,Laptop Stand,Office,1,45,Austin,Card
+R1004,2026/01/05,David Lee ,david@email.com,Wireless Mouse,Accessories,1,25,Seattle,UPI
+R1005,06-01-2026,Eva Brown,eva@email.com,Keyboard,Accessories,1,40,New York,Card
+R1006,Jan 7 2026,Frank Moore,frank@email.com,Monitor,Electronics,2,180,Boston,Card
+R1007,,Grace Kim,grace@email.com,USB-C Cable,Accessories,5,12,Chicago,Cash
+R1008,2026-01-08,Henry Ford,henry@email.com,Desk Lamp,Office,2,30,Austin,Card
+R1009,09/01/2026,Ivy Chen,ivy@email.com,Monitor,Electronics,1,180,Seattle,Card
+R1010,10 Jan 2026,Jack Wilson,jack@email.com,Wireless Mouse,Accessories,,25,Miami,Cash
+R1011,2026-01-11,Alice Johnson,alice@email.com,Keyboard,Accessories,2,40,New York,Card
+R1012,12/01/26,Bob Smith ,bob@email.com,Monitor,Electronics,1,180,Chicago,UPI
+R1013,2026-01-12,Carla Gomez,carla@email.com,Desk Lamp,Office,3,30,Austin,Card
+R1014,13-Jan-2026,David Lee,david@email.com,Laptop Stand,Office,2,45,Seattle,Card
+R1015,2026/01/14,Eva Brown,eva@email.com,Wireless Mouse,Accessories,4,25,New York,Cash
+R1016,15-01-2026,Frank Moore ,frank@email.com,Keyboard,Accessories,1,40,Boston,Card
+R1017,Jan 16 2026,Grace Kim,grace@email.com,Monitor,Electronics,1,180,Chicago,Card
+R1018,2026-01-17,Henry Ford,henry@email.com,USB-C Cable,Accessories,2,12,Austin,Cash
+R1019,18/01/2026,Ivy Chen ,ivy@email.com,Desk Lamp,Office,1,30,Seattle,Card
+R1020,19 Jan 2026,Jack Wilson,jack@email.com,Monitor,Electronics,2,180,Miami,Card

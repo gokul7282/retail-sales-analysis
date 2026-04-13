@@ -1,0 +1,5 @@
+1. The top 3 products contribute the highest share of total revenue.
+2. A small group of customers generate most of the sales, showing the presence of high-value customers.
+3. Total revenue helps measure the overall business performance.
+4. Some products perform much better than others in terms of revenue generation.
+5. Sales are concentrated among a few products and customers, which can help in targeted business decisions.
